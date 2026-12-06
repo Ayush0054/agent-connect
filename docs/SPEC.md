@@ -120,7 +120,7 @@ Postgres on Neon. The schema is `apps/gateway/schema.sql`.
 
 ## 6. Not built
 
-These are known gaps, not plans with dates.
+These are known gaps, not plans with dates. Planned work, including rate limiting of tool calls and monetization, is in [TODO.md](TODO.md).
 
 1. Apps with neither an MCP server nor an OpenAPI spec (UI-only platforms).
 2. Verifying the agent assertion in a plain REST handler with the server SDK. Today the SDK verifies it only inside MCP tool handlers.
